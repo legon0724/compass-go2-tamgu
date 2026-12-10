@@ -12,6 +12,7 @@
 | `make_report_figures.py` | 보고서 그림 1~5를 JSON에서 직접 생성 |
 | `data/cpu_results_20260812.json` | 비교용 CPU 측정 원시 결과 사본(원본: grade2-club-individual-research) |
 | `figures/` | 생성된 그림 |
+| `report/` | 2026.10.29 제출한 CoMPaSS 집중 탐구 결과 보고서(최종본) PDF, 제출본 그대로 |
 
 ## 재현
 ```
@@ -33,3 +34,6 @@ INT8 커널은 FP32보다 2.98배, TF32보다 1.48배 빨랐지만, 입력 양�
 ## 기록 정리
 - 2026년 8월 1차 측정의 원시 파일은 장비 초기화로 남지 않았다. 원시 파일로 검증할 수 없는 값은 쓰지 않기로 하고, 같은 `run_dgx_benchmark.py`로 10월 26일에 다시 측정했다.
 - 8월 커밋의 `make_dgx_chart.py`는 수치를 코드에 직접 적은 그래프 코드여서 삭제하고, JSON을 읽는 `make_report_figures.py`로 바꿨다.
+
+## 후속 실험
+같은 CPU·같은 입력에서 최적화된 INT8 경로(PyTorch, ONNX Runtime)를 비교한 후속 실험(2026-12-10)은 [grade2-club-individual-research/followup_20261210](https://github.com/legon0724/grade2-club-individual-research/tree/main/followup_20261210)에 있다.
