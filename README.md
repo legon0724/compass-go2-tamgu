@@ -1,5 +1,7 @@
 # CoMPaSS 고2 탐구: DGX Spark에서 INT8 양자화 행렬곱 측정
 
+**한국어** | [English](README.en.md) | [日本語](README.ja.md)
+
 양자화 기반 저비용 AI 가속기의 개발도상국 보급 전략 탐구에서 사용한 측정 코드와 원시 결과.
 
 ## 파일
@@ -11,8 +13,8 @@
 | `capture/` | 실행 터미널 출력 캡처, 캡처 방식 메모, SHA-256 해시, 종료 코드 |
 | `make_report_figures.py` | 보고서 그림 1~5를 JSON에서 직접 생성 |
 | `data/cpu_results_20260812.json` | 비교용 CPU 측정 원시 결과 사본(원본: grade2-club-individual-research) |
-| `figures/` | 생성된 그림 |
-| `report/` | 2026.10.29 제출한 CoMPaSS 집중 탐구 결과 보고서(최종본) PDF, 제출본 그대로 |
+| `figures/` | 생성된 그림 (`figures/en/`, `figures/ja/`는 같은 JSON으로 그린 영어·일본어 라벨 버전) |
+| `report/` | 2026.10.29 제출한 CoMPaSS 집중 탐구 결과 보고서(최종본) PDF, 제출본 그대로. `report/en/`, `report/ja/`는 영어·일본어 번역본(원본은 한국어 제출본) |
 
 ## 재현
 ```
